@@ -1,0 +1,419 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+   font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 12px;
+  font-style: normal;
+}
+
+
+
+.marquee{
+  list-style: none;
+  display: flex;
+  background-color: rgb(21,21, 21);
+  color: white;
+  font-size: 13px;
+  justify-content: space-between;
+  padding: 15px;
+  
+}
+
+.summer{
+  list-style: none;
+  display: flex;
+  background-color: rgb(21,21, 21);
+  color: white;
+  font-size: 13px;
+  justify-content: space-between;
+}
+
+
+
+.boys{
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url(/static/boys.webp);
+  height: 100vh;
+  background-color: rgb(203, 199, 199);
+  background-blend-mode: multiply;
+}
+
+
+
+.navbar{
+  display: flex;
+  color: white;
+  list-style: none;
+  gap: 40px;
+  font-size: 12px;
+  font-weight: bold;
+  height: 80px;
+  padding-top: 35px;
+  padding-left: 40px;
+}
+
+.boys5:hover{
+  background-color: black;
+  transition: 1s;
+}
+
+ .login{
+  border: none;
+  color: white;
+  font-size: 12px;
+  margin-right: 40px;
+  margin-top: 35px;
+  background-color: rgb(67, 67, 67);
+ }
+ .nav1{ 
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px white solid;
+ }
+ .logo{
+  background-image: url(/static/logo2.svg);
+  height: 30px;
+  width: 125px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  justify-content: center;
+  margin-top: 25px;
+  margin-left: -300px;
+ }
+ .h6{ 
+  color: white;
+  padding-left: 530px;
+  margin-top: 310px;
+  font-size: 12px;
+ }
+ .newin{
+  font-size: 12px;
+  margin-top: 100px;
+  font-weight: 550;
+  margin-left: 50px;
+ }
+ .explore{
+   font-size: 12px;
+  justify-content: space-between;
+  display: flex;
+  margin-left: 50px;
+  margin-right: 50px;
+ }
+ .a{
+  text-decoration:underline black;
+  color: black;
+ }
+ .first{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 30px;
+ }
+ .box1{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/cap.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .box1:hover{
+  background-image: url(/static/boy1.webp);
+ }
+
+
+ .box2{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/shorts1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .box2:hover{
+  background-image: url(/static/shorts2.webp);
+ }
+
+
+ .box3{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/shirt1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .box3:hover{
+  background-image: url(/static/shirt\ 2.webp);
+ }
+
+
+
+ .box4{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/color1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .box4:hover{
+  background-image: url(/static/color2.webp);
+ }
+
+ .hat1{
+  margin-left:70px ;
+  font-size: 14px;
+  font-weight: 100;
+ }
+
+ .jorts1{
+  margin-left:70px ;
+ }
+
+ .tee1{
+  margin-left:70px ;
+ }
+ .burna1{
+  margin-left:70px ;
+ }
+  .second{
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 30px;}
+ .box5{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/crazy1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+
+ .box5:hover{
+  background-image: url(/static/crazy2.webp);
+ }
+
+
+ .box6{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/style2.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .box6:hover{
+  background-image: url(/static/style1.webp);
+ }
+
+
+ .box7{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/girl1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .box7:hover{
+  background-image: url(/static/girl2.webp);
+  background-color: white;
+ }
+
+
+
+ .box8{
+  width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/skirt.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+ .box8:hover{
+  background-image: url(/static/skirt2.webp);
+  background-color: white;
+ }
+ .hat1{
+  margin-left:70px ;
+  font-size: 14px;
+  font-weight: 100;
+ }
+
+ .jorts1{
+  margin-left:70px ;
+ }
+
+ .tee1{
+  margin-left:70px ;
+ }
+ .burna1{
+  margin-left:70px ;
+ }
+ .both{
+  display: flex;
+ }
+
+ .makeup{
+  width: 632px;
+  height: 790px;
+  background-image: url(/static/makeup.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+ }
+.men{
+   width: 632px;
+  height: 790px;
+  background-image: url(/static/47.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+.third{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.box9{
+   width: 269px;
+  height: 336px;
+  background-image: url(/static/cap.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+}
+
+.box9:hover{
+  background-image:url(/static/boy1.webp);
+}
+
+.box10{
+   width: 269px;
+  height: 336px;
+  background-image: url(/static/style2.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+  background-blend-mode: multiply;
+}
+.box10:hover{
+  background-image:url(/static/style1.webp);
+
+}
+.box11{
+   width: 269px;
+  height: 336px;
+  background-image: url(/static/crazy1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+}
+.box11:hover{
+  background-image:url(/static/crazy2.webp);
+  background-color: none;
+}
+.box12{
+   width: 269px;
+  height: 336px;
+  background-image: url(/static/multicolor1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+   background-color: whitesmoke;
+  background-blend-mode: multiply;
+}
+.box12:hover{
+  background-image:url(/static/multicolor2.webp);
+}
+
+.forth{
+  display: flex;
+  margin-top: 50px;
+  gap: 30px;
+  justify-content: center;
+}
+
+.box13{
+   width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/mtshorts1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.box13:hover{
+  background-image:url(/static/mtshorts2.webp);
+}
+.box14{
+   width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/designsleeves1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.box14:hover{
+  background-image:url(/static/designsleeves2.webp);
+}
+.box15{
+   width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/designtrouser1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.box15:hover{
+  background-image:url(/static/designtrouser2.webp);
+}
+.box16{
+   width: 269px;
+  height: 336px;
+  background-color: whitesmoke;
+  background-blend-mode: multiply;
+  background-image: url(/static/designshirt1.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.box16:hover{
+  background-image:url(/static/designshirt2.webp);
+}
